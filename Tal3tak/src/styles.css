@@ -1,3 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+@utility container {
+    margin-inline: atuo;
+}
+
+@theme {
+    --color-60: #F8FaFC;
+    --color-30: #1E3A8A;
+    --color-10: #EF4444;
+}

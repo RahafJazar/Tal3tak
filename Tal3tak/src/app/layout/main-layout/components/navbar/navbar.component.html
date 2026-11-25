@@ -1,2 +1,110 @@
-<p>navbar works!</p>
-<i class="fa-solid fa-house" style="color: rgb(232, 23, 23);"></i>
+<nav class="bg-color-30 fixed top-0 z-50 w-full backdrop-blur-md border-b border-gray-100 shadow-sm">
+    <div class="max-w-screen-2xl mx-auto px-5 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+
+            <!-- Logo -->
+            <a href="/" class="flex items-center gap-3 shrink-0">
+                <img src="assets/imgs/logo.png" class="h-11 w-auto object-contain" alt="Tal3tak Logo">
+                <span class="text-2xl font-extrabold tracking-tight text-white/90">
+                    Tal<span class="text-emerald-600">3</span>tak
+                </span>
+            </a>
+
+            <!-- Navigation Links -->
+            <div class="hidden md:flex items-center gap-8">
+                <!-- Search -->
+                <div class="hidden lg:flex items-center relative">
+                    <svg class="absolute left-4 w-5 h-5 text-gray-400" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7" stroke-width="1.8" />
+                        <path d="m20 20-4-4" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+
+                    <input type="text" placeholder="Search anything..." class="w-64 pl-11 pr-4 py-2.5 text-sm   border border-gray-200
+                        rounded-full outline-none focus:border-emerald-500 focus:ring-2
+                        focus:ring-emerald-100 transition">
+                </div>
+            </div>
+
+            <!-- Right Actions -->
+            <div class="flex items-center gap-4">
+
+
+                <!-- User Profile -->
+                <button type="button" id="user-menu-button" data-dropdown-toggle="user-dropdown" class="flex items-center gap-3 p-1.5 pr-3 rounded-full hover:bg-gray-50
+                   cursor-pointer border border-transparent hover:border-gray-200 transition">
+
+                    <img src="assets/imgs/user.png"
+                        class="w-10 h-10 rounded-full object-cover border-2 border-emerald-100" alt="User">
+
+                    <div class="hidden sm:block text-left">
+                        <p class="text-sm font-bold text-gray-800">Joseph McFall</p>
+                        <p class="text-xs text-gray-500">Personal Account</p>
+                    </div>
+
+                    <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6" />
+                    </svg>
+                </button>
+
+                <!-- Profile Dropdown -->
+                <div id="user-dropdown" class="hidden absolute top-16 right-5 z-50 w-60 bg-white
+                    border border-gray-100 rounded-2xl shadow-xl overflow-hidden">
+
+                    <div class="px-4 py-4 bg-gray-50 border-b border-gray-100">
+                        <p class="text-sm font-bold text-gray-900">Joseph McFall</p>
+                        <p class="text-xs text-gray-500 mt-1">name@example.com</p>
+                    </div>
+
+                    <ul class="p-2 text-sm text-gray-600 font-medium">
+                        <li>
+                            <a href="#"
+                                class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-emerald-50 hover:text-emerald-700 transition">
+                                <span>👤</span> My Profile
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-emerald-50 hover:text-emerald-700 transition">
+                                <span>⚙️</span> Settings
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-emerald-50 hover:text-emerald-700 transition">
+                                <span>❤️</span> Favorites
+                            </a>
+                        </li>
+                        <li class="border-t border-gray-100 mt-2 pt-2">
+                            <a href="#"
+                                class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-red-50 hover:text-red-600 transition">
+                                <span>↪</span> Sign Out
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile Menu -->
+                <button type="button" data-collapse-toggle="navbar-user" aria-controls="navbar-user"
+                    aria-expanded="false" class="md:hidden p-2.5 rounded-xl text-gray-600 hover:bg-gray-100 transition">
+
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="navbar-user" class="hidden md:hidden pb-5">
+            <div class="flex flex-col gap-2 pt-3 border-t border-gray-100">
+                <div class="relative mt-2">
+                    <input type="text" placeholder="Search anything..." class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl
+                        outline-none focus:border-emerald-500">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</nav>
